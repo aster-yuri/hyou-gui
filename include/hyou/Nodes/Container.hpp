@@ -9,3 +9,4 @@ namespace hyou {
             static std::shared_ptr<hyou::Container> create();
     };
 };
+
